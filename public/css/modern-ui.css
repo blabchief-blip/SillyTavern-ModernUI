@@ -1,0 +1,292 @@
+/* ============================================
+   SILLYTAVERN MODERN UI THEME
+   Modern WhatsApp/Telegram-style interface
+   ============================================ */
+
+/* === MESSAGE BUBBLES === */
+#chat {
+    gap: 4px;
+    padding: 8px;
+}
+
+.mes {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.mes_block {
+    max-width: 75%;
+    min-width: 120px;
+    padding: 2px 0;
+}
+
+.mes_text {
+    background: var(--SmartThemeBotMesBlurTintColor, rgba(60, 60, 60, 0.9)) !important;
+    border-radius: 18px !important;
+    border-top-left-radius: 4px !important;
+    padding: 10px 14px !important;
+    margin: 2px 0 !important;
+    font-size: 14.5px !important;
+    line-height: 1.5 !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1) !important;
+}
+
+/* Character messages - left aligned */
+.mes[is_user="false"] .mes_text {
+    border-top-left-radius: 4px !important;
+    border-top-right-radius: 18px !important;
+}
+
+/* User messages - right aligned */
+.mes[is_user="true"] {
+    display: flex !important;
+    justify-content: flex-end !important;
+}
+
+.mes[is_user="true"] .mes_block {
+    align-items: flex-end !important;
+}
+
+.mes[is_user="true"] .mes_text {
+    background: var(--SmartThemeUserMesBlurTintColor, rgba(40, 100, 180, 0.85)) !important;
+    border-top-left-radius: 18px !important;
+    border-top-right-radius: 4px !important;
+    color: #fff !important;
+}
+
+.mes[is_user="true"] .mes_text .mes_roleplay_content {
+    color: #fff !important;
+}
+
+/* Avatar styling */
+.mesAvatarWrapper {
+    width: 32px !important;
+    height: 32px !important;
+    margin-right: 8px !important;
+    margin-left: 0 !important;
+}
+
+.mesAvatarWrapper .avatar {
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+}
+
+.mes[is_user="true"] .mesAvatarWrapper {
+    order: 2 !important;
+    margin-right: 0 !important;
+    margin-left: 8px !important;
+}
+
+/* Hide name for user messages */
+.mes[is_user="true"] .ch_name {
+    display: none !important;
+}
+
+/* === SEND FORM / INPUT AREA === */
+#send_form {
+    background: rgba(30, 30, 35, 0.95) !important;
+    backdrop-filter: blur(10px) !important;
+    border-top: 1px solid rgba(255,255,255,0.1) !important;
+    padding: 12px 16px !important;
+    gap: 10px !important;
+}
+
+#chat_input {
+    background: rgba(55, 55, 60, 0.9) !important;
+    border: 1px solid rgba(255,255,255,0.15) !important;
+    border-radius: 24px !important;
+    padding: 12px 18px !important;
+    font-size: 15px !important;
+    color: #fff !important;
+    transition: all 0.2s ease !important;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.2) !important;
+}
+
+#chat_input:focus {
+    outline: none !important;
+    border-color: rgba(100, 150, 255, 0.5) !important;
+    box-shadow: 0 0 0 3px rgba(100, 150, 255, 0.15), inset 0 1px 3px rgba(0,0,0,0.2) !important;
+}
+
+#chat_input::placeholder {
+    color: rgba(255,255,255,0.4) !important;
+}
+
+#send_form button {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+    border: none !important;
+    border-radius: 50% !important;
+    width: 46px !important;
+    height: 46px !important;
+    min-width: 46px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.4) !important;
+}
+
+#send_form button:hover {
+    transform: scale(1.05) !important;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.5) !important;
+}
+
+#send_form button:active {
+    transform: scale(0.95) !important;
+}
+
+/* === TOP BAR / NAVIGATION === */
+#top-bar {
+    background: rgba(25, 25, 30, 0.98) !important;
+    backdrop-filter: blur(10px) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+}
+
+.menu_button {
+    border-radius: 10px !important;
+    transition: all 0.15s ease !important;
+}
+
+.menu_button:hover {
+    background: rgba(255,255,255,0.1) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* === LEFT SIDEBAR === */
+#left-nav-panel {
+    background: rgba(22, 22, 28, 0.98) !important;
+    border-right: 1px solid rgba(255,255,255,0.08) !important;
+}
+
+/* === CHARACTER NAME DISPLAY === */
+.ch_name {
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    opacity: 0.7 !important;
+    margin-bottom: 2px !important;
+}
+
+/* === CHAT BACKGROUND === */
+#chat_sort童话排序,
+#chat,
+.chat {
+    background: transparent !important;
+}
+
+body {
+    background-color: #0f0f12 !important;
+}
+
+/* === SCROLLBAR MODERN === */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.2) !important;
+    border-radius: 3px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255,255,255,0.3) !important;
+}
+
+/* === MESSAGE BUTTONS === */
+.mes_button {
+    background: rgba(0,0,0,0.3) !important;
+    border-radius: 50% !important;
+    width: 28px !important;
+    height: 28px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    opacity: 0.6 !important;
+    transition: all 0.15s ease !important;
+}
+
+.mes_button:hover {
+    opacity: 1 !important;
+    background: rgba(0,0,0,0.5) !important;
+}
+
+/* === TIMESTAMP === */
+.timestamp {
+    font-size: 10px !important;
+    opacity: 0.5 !important;
+}
+
+/* === DRAWERS / PANELS === */
+.drawer {
+    background: rgba(25, 25, 32, 0.98) !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+.drawer-content {
+    background: rgba(25, 25, 32, 0.98) !important;
+}
+
+/* === INPUT FIELD COLORS === */
+input[type="text"],
+input[type="search"],
+textarea,
+select {
+    background: rgba(55, 55, 60, 0.9) !important;
+    border: 1px solid rgba(255,255,255,0.15) !important;
+    border-radius: 10px !important;
+    color: #fff !important;
+}
+
+input[type="text"]:focus,
+input[type="search"]:focus,
+textarea:focus {
+    border-color: rgba(100, 150, 255, 0.5) !important;
+    box-shadow: 0 0 0 3px rgba(100, 150, 255, 0.1) !important;
+}
+
+/* === TOGGLE/SWITCH MODERN === */
+.toggle {
+    background: rgba(80, 80, 90, 0.9) !important;
+    border-radius: 20px !important;
+}
+
+.toggle.checked {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+}
+
+/* === POPUP / MODAL MODERN === */
+.popup {
+    background: rgba(30, 30, 38, 0.98) !important;
+    backdrop-filter: blur(15px) !important;
+    border-radius: 16px !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5) !important;
+}
+
+/* === CHARACTER CARDS === */
+.character-select {
+    background: rgba(40, 40, 50, 0.8) !important;
+    border-radius: 12px !important;
+    transition: all 0.2s ease !important;
+}
+
+.character-select:hover {
+    background: rgba(60, 60, 80, 0.8) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* === WORLD INFO === */
+.world-info-item {
+    background: rgba(40, 40, 50, 0.8) !important;
+    border-radius: 10px !important;
+    border: 1px solid rgba(255,255,255,0.08) !important;
+}
